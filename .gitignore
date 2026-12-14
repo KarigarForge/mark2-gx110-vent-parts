@@ -1,0 +1,6 @@
+# OpenSCAD and slicer leftovers
+*.scad.bak
+*.3mf
+*.gcode
+*.gcode.3mf
+.DS_Store
